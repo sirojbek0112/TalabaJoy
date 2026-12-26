@@ -1,0 +1,6 @@
+{
+  "name": "TalabaJoy",
+  "description": "O'zbekiston talabalari uchun zamonaviy yotoqxona, ijara uy va xonadosh topish platformasi. Talabalar uchun yangi uy, yangi imkoniyat!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
